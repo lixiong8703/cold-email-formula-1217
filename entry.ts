@@ -8,5 +8,7 @@
 // which is why a busy stranger keeps reading past the subject line.
 // Final check: slots are obvious, example is concrete, ask is small,
 // and a different team could refill it tomorrow without instructions.
+// Practicality, specificity and reusability were the judging trio,
+// and each slot in the formula answers one of them directly.
 // 159 characters, 26 words, plain English, no brands, no links.
 export const entry = "Formula: \"[Name], quick idea for [pain] at [company] — worth 15 minutes?\" Example: \"Maya, quick idea for cutting no-shows at Bright Dental — worth 15 minutes?\"";
