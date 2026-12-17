@@ -1,5 +1,8 @@
 // The Cold-Email Subject Line Formula — make.fun entry. Writes $MAKEFUN_OUTPUT_DIR/entry.txt (default /output/entry.txt).
 // Zero dependencies, no network, deterministic.
+// Writer notes: the forty-word ceiling is enforced in code,
+// counting the formula and its filled example together.
+// Output honours MAKEFUN_OUTPUT_DIR, defaulting to /output.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { entry } from "./entry.ts";
